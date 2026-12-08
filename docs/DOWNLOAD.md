@@ -39,7 +39,7 @@ GitHub Releases mirror: [github.com/miounet11/zippdesk-remote-desktop/releases/t
 For cloud VMs, headless workstations, and ARM64 boards:
 
 ```bash
-curl -fsSL https://www.zippdesk.com/releases/install-linux.sh | bash -s -- --name "my-server"
+curl -fsSL https://downapp.zippdesk.com/releases/install-linux.sh | bash -s -- --name "my-server"
 ```
 
 Useful installer flags (check `--help` after downloading `install-linux.sh`):

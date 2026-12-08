@@ -44,17 +44,17 @@ Choose either **GitHub Releases** or the **Official CDN** (`zippdesk.com`). Ever
 
 | Platform | Package / Architecture | Size | GitHub Mirror | Official CDN | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| **macOS** | Apple Silicon Installer (`.dmg`) | `25.9 MB` | [Download DMG](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/Zipp_1.1.3_aarch64.dmg) | [Official CDN](https://www.zippdesk.com/releases/Zipp_1.1.3_aarch64.dmg) | macOS 13.0+, Developer ID signed &amp; Apple notarized |
-| **macOS** | App Bundle Archive (`.app.tar.gz`) | `23.3 MB` | [Download Archive](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/Zipp_1.1.3_aarch64.app.tar.gz) | [Official CDN](https://www.zippdesk.com/releases/Zipp_1.1.3_aarch64.app.tar.gz) | Standalone Apple Silicon `.app` bundle |
-| **Windows** | 64-bit Installer (`-setup.exe`) | `12.7 MB` | [Download Setup](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/Zipp_1.1.3_x64-setup.exe) | [Official CDN](https://www.zippdesk.com/releases/Zipp_1.1.3_x64-setup.exe) | Windows 10 / 11 (x64) standard installer |
-| **Windows** | 64-bit Portable (`-portable.exe`) | `51.4 MB` | [Download Portable](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/Zipp_1.1.3_x64-portable.exe) | [Official CDN](https://www.zippdesk.com/releases/Zipp_1.1.3_x64-portable.exe) | Zero-install portable executable for USB or locked PCs |
-| **Linux** | Debian / Ubuntu (`amd64.deb`) | `13.4 MB` | [Download DEB](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/Zipp_1.1.3_amd64.deb) | [Official CDN](https://www.zippdesk.com/releases/Zipp_1.1.3_amd64.deb) | Desktop app with app-menu launcher |
-| **Linux** | Desktop Tarball (`linux_amd64.tar.gz`) | `19.6 MB` | [Download TAR.GZ](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/Zipp_1.1.3_linux_amd64.tar.gz) | [Official CDN](https://www.zippdesk.com/releases/Zipp_1.1.3_linux_amd64.tar.gz) | Universal Linux x86_64 desktop binary |
-| **Linux Server** | Headless Agent (`x86_64`) | `23.3 MB` | [Download x86_64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/zipp-agent-linux-x86_64) | [Official CDN](https://www.zippdesk.com/releases/zipp-agent-linux-x86_64) | Unattended headless server daemon |
-| **Linux Server** | Headless Agent (`aarch64`) | `19.3 MB` | [Download ARM64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/zipp-agent-linux-aarch64) | [Official CDN](https://www.zippdesk.com/releases/zipp-agent-linux-aarch64) | ARM64 cloud VMs, SBCs &amp; edge nodes |
-| **Linux Server** | One-Click Install Script (`.sh`) | `6.0 KB` | [Download Script](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/install-linux.sh) | [Official CDN](https://www.zippdesk.com/releases/install-linux.sh) | Automated systemd service setup |
-| **Android** | ARM64 Package (`arm64.apk`) | `7.7 MB` | [Download APK](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/Zipp_1.1.3_arm64.apk) | [Official CDN](https://www.zippdesk.com/releases/Zipp_1.1.3_arm64.apk) | Broad compatibility including older Android devices |
-| **iOS** | Signed Package (`ios.ipa`) | `4.1 MB` | [Download IPA](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/Zipp_1.1.3_ios.ipa) | [Official CDN](https://www.zippdesk.com/releases/Zipp_1.1.3_ios.ipa) | Signed iOS 13.0+ package (TestFlight Apple ID `6844408887`) |
+| **macOS** | Apple Silicon Installer (`.dmg`) | `25.9 MB` | [Download DMG](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/Zipp_1.1.3_aarch64.dmg) | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.3_aarch64.dmg) | macOS 13.0+, Developer ID signed &amp; Apple notarized |
+| **macOS** | App Bundle Archive (`.app.tar.gz`) | `23.3 MB` | [Download Archive](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/Zipp_1.1.3_aarch64.app.tar.gz) | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.3_aarch64.app.tar.gz) | Standalone Apple Silicon `.app` bundle |
+| **Windows** | 64-bit Installer (`-setup.exe`) | `12.7 MB` | [Download Setup](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/Zipp_1.1.3_x64-setup.exe) | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.3_x64-setup.exe) | Windows 10 / 11 (x64) standard installer |
+| **Windows** | 64-bit Portable (`-portable.exe`) | `51.4 MB` | [Download Portable](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/Zipp_1.1.3_x64-portable.exe) | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.3_x64-portable.exe) | Zero-install portable executable for USB or locked PCs |
+| **Linux** | Debian / Ubuntu (`amd64.deb`) | `13.4 MB` | [Download DEB](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/Zipp_1.1.3_amd64.deb) | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.3_amd64.deb) | Desktop app with app-menu launcher |
+| **Linux** | Desktop Tarball (`linux_amd64.tar.gz`) | `19.6 MB` | [Download TAR.GZ](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/Zipp_1.1.3_linux_amd64.tar.gz) | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.3_linux_amd64.tar.gz) | Universal Linux x86_64 desktop binary |
+| **Linux Server** | Headless Agent (`x86_64`) | `23.3 MB` | [Download x86_64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/zipp-agent-linux-x86_64) | [Official CDN](https://downapp.zippdesk.com/releases/zipp-agent-linux-x86_64) | Unattended headless server daemon |
+| **Linux Server** | Headless Agent (`aarch64`) | `19.3 MB` | [Download ARM64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/zipp-agent-linux-aarch64) | [Official CDN](https://downapp.zippdesk.com/releases/zipp-agent-linux-aarch64) | ARM64 cloud VMs, SBCs &amp; edge nodes |
+| **Linux Server** | One-Click Install Script (`.sh`) | `6.0 KB` | [Download Script](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/install-linux.sh) | [Official CDN](https://downapp.zippdesk.com/releases/install-linux.sh) | Automated systemd service setup |
+| **Android** | ARM64 Package (`arm64.apk`) | `7.7 MB` | [Download APK](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/Zipp_1.1.3_arm64.apk) | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.3_arm64.apk) | Broad compatibility including older Android devices |
+| **iOS** | Signed Package (`ios.ipa`) | `4.1 MB` | [Download IPA](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.3/Zipp_1.1.3_ios.ipa) | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.3_ios.ipa) | Signed iOS 13.0+ package (TestFlight Apple ID `6844408887`) |
 
 - Full checksum manifest: [`checksums/v1.1.3-SHA256SUMS.txt`](checksums/v1.1.3-SHA256SUMS.txt)
 - Step-by-step installation &amp; checksum verification guide: [`docs/DOWNLOAD.md`](docs/DOWNLOAD.md)
@@ -128,7 +128,7 @@ Looking for a lightweight, ad-free alternative to traditional remote desktop too
 ### Linux Headless Server (One-Line Install)
 
 ```bash
-curl -fsSL https://www.zippdesk.com/releases/install-linux.sh | bash -s -- --name "my-server"
+curl -fsSL https://downapp.zippdesk.com/releases/install-linux.sh | bash -s -- --name "my-server"
 ```
 
 ### Verify Downloaded Installers
