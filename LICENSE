@@ -1,0 +1,21 @@
+Zipp (ZippDesk) Official Binary Distribution Notice
+Copyright (c) 2025-2026 Zipp Labs Inc. All rights reserved.
+
+1. Proprietary Software
+Zipp (ZippDesk) is proprietary, closed-source software owned by Zipp Labs Inc.
+This repository provides official binary installers, SHA-256 verification manifests,
+and multilingual documentation for end users. No source code license is granted.
+
+2. Permitted Use
+You may download and redistribute unaltered official Zipp installers solely
+as permitted under the Zipp Terms of Service:
+https://www.zippdesk.com/terms
+
+3. Verification & Official Channels
+Always verify downloaded installers against the published SHA-256 checksums:
+- Official Website: https://www.zippdesk.com
+- Official Download Center: https://www.zippdesk.com/download
+- GitHub Releases: https://github.com/miounet11/zippdesk-remote-desktop/releases
+
+4. Support
+For licensing or enterprise inquiries, contact: support@zippdesk.com

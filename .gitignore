@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+*.dmg
+*.exe
+*.deb
+*.apk
+*.aab
+*.ipa
+*.tar.gz
+*.zip
+*.xcarchive*
+zipp-agent-linux-*

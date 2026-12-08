@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official Download Center
+    url: https://www.zippdesk.com/download
+    about: Download the latest signed Zipp installers from zippdesk.com
+  - name: Documentation & Quick Start
+    url: https://www.zippdesk.com/docs
+    about: Read official setup guides and troubleshooting docs
+  - name: Frequently Asked Questions
+    url: https://www.zippdesk.com/faq
+    about: Browse common answers before opening an issue
+  - name: System Status
+    url: https://www.zippdesk.com/status
+    about: Check live service status for Zipp

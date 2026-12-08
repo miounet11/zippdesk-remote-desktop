@@ -1,0 +1,19 @@
+name: Feature or Compatibility Request
+description: Request support for a device, platform, or workflow
+title: "[Request] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Describe the platform, device, or workflow you would like Zipp to support.
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Target Device / OS
+      placeholder: "e.g. Ubuntu 24.04, Windows 11, Android 12"
+    validations:
+      required: false
