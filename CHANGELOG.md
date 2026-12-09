@@ -1,12 +1,18 @@
 # Zipp Release Notes
 
-- **Latest Version:** `v1.1.3` (`2026-12-08`)
+- **Latest Version:** `v1.1.4` (`2026-12-09`)
 - **First Release:** `v0.1.0` (`2025-02-14`)
-- **Total Releases:** 27 iterations across macOS, Windows, Linux, iOS, Android, and Web
+- **Total Releases:** 28 iterations across macOS, Windows, Linux, iOS, Android, and Web
 
 ---
 
-## `v1.1.3` (2026-12-08) — Latest
+## `v1.1.4` (2026-12-09) — Latest
+
+- Noticeably smoother remote desktop playback with faster crisp startup and higher frame fluidity across macOS and Windows.
+- Snappier mouse and keyboard responsiveness with lower end-to-end control latency during rapid movement and everyday work.
+- Continued cross-platform stability, compatibility, and connection resilience polish.
+
+## `v1.1.3` (2026-12-08)
 
 - Broader compatibility across older Android devices, Windows 10/11 PCs, and macOS releases.
 - Cleaner instant exit and fewer reconnect prompts after a remote session ends.
