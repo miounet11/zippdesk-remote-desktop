@@ -1,12 +1,18 @@
 # Zipp Release Notes
 
-- **Latest Version:** `v1.1.9` (`2026-12-10`)
+- **Latest Version:** `v1.1.10` (`2026-12-10`)
 - **First Release:** `v0.1.0` (`2025-02-14`)
-- **Total Releases:** 33 iterations across macOS, Windows, Linux, iOS, Android, and Web
+- **Total Releases:** 34 iterations across macOS, Windows, Linux, iOS, Android, and Web
 
 ---
 
-## `v1.1.9` (2026-12-10) — Latest
+## `v1.1.10` (2026-12-10) — Latest
+
+- Reorganized Live Workspace Hub tasks into collapsible project folders with AI tool badges, live status dots, expand/collapse all controls, and quick terminal takeover.
+- Added customizable Sound Feedback for task prompts, completions, and activity updates with Chime, Soft Bell, and Pulse tone styles, trigger filters, volume control, and instant preview.
+- Improved workspace task title cleanup so automated status summaries stay crisp and readable without stray metadata tags.
+
+## `v1.1.9` (2026-12-10)
 
 - Promoted Private Network to a dedicated top-level sidebar hub with live meshed-device counts, one-click setup for online devices, and quick member navigation.
 - Added inline Private Network virtual IP badges directly in My Devices with one-click copy and a shortcut to your private LAN overview.

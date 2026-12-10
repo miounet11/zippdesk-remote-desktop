@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/miounet11/zippdesk-remote-desktop/releases/tag/v1.1.9"><img src="https://img.shields.io/badge/最新版本-v1.1.9-111827?style=flat-square" alt="最新版本 v1.1.9" /></a>
+  <a href="https://github.com/miounet11/zippdesk-remote-desktop/releases/tag/v1.1.10"><img src="https://img.shields.io/badge/最新版本-v1.1.10-111827?style=flat-square" alt="最新版本 v1.1.10" /></a>
   <img src="https://img.shields.io/badge/支持平台-macOS%20%7C%20Windows%20%7C%20Linux%20%7C%20Android%20%7C%20iOS-2563eb?style=flat-square" alt="全平台支持" />
   <img src="https://img.shields.io/badge/安全加密-零知识端到端加密-059669?style=flat-square" alt="零知识端到端加密" />
   <a href="https://www.zippdesk.com/zh-cn/"><img src="https://img.shields.io/badge/官方网站-zippdesk.com-0f172a?style=flat-square" alt="Zipp 中文官网" /></a>
@@ -37,33 +37,33 @@
 
 ---
 
-## Zipp `v1.1.9` 官方下载（2026-12-10）
+## Zipp `v1.1.10` 官方下载（2026-12-10）
 
-您可通过 **GitHub Releases** 或 **官方高速镜像（zippdesk.com）** 下载同一份官方签名安装包，下载后可使用 [`checksums/v1.1.9-SHA256SUMS.txt`](checksums/v1.1.9-SHA256SUMS.txt) 核对文件完整性：
+您可通过 **GitHub Releases** 或 **官方高速镜像（zippdesk.com）** 下载同一份官方签名安装包，下载后可使用 [`checksums/v1.1.10-SHA256SUMS.txt`](checksums/v1.1.10-SHA256SUMS.txt) 核对文件完整性：
 
 | 平台 | 安装包类型 | 文件大小 | GitHub 下载 | 官方镜像 | 说明 |
 | --- | --- | ---: | --- | --- | --- |
-| **macOS** | Apple Silicon 安装包 (`.dmg`) | `26.0 MB` | [下载 DMG](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.9/Zipp_1.1.9_aarch64.dmg) | [官方下载](https://downapp.zippdesk.com/releases/Zipp_1.1.9_aarch64.dmg) | macOS 13.0+，已完成 Developer ID 签名与 Apple 公证 |
-| **macOS** | 应用归档包 (`.app.tar.gz`) | `23.4 MB` | [下载归档包](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.9/Zipp_1.1.9_aarch64.app.tar.gz) | [官方下载](https://downapp.zippdesk.com/releases/Zipp_1.1.9_aarch64.app.tar.gz) | Apple Silicon `.app` 独立应用包 |
-| **Windows** | 64 位安装版 (`-setup.exe`) | `12.8 MB` | [下载安装版](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.9/Zipp_1.1.9_x64-setup.exe) | [官方下载](https://downapp.zippdesk.com/releases/Zipp_1.1.9_x64-setup.exe) | Windows 10 / 11（64 位）标准安装程序 |
-| **Windows** | 64 位绿色免安装版 (`-portable.exe`) | `51.7 MB` | [下载绿色版](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.9/Zipp_1.1.9_x64-portable.exe) | [官方下载](https://downapp.zippdesk.com/releases/Zipp_1.1.9_x64-portable.exe) | 免安装单文件便携版，即点即用 |
-| **Linux** | Ubuntu / Debian 桌面版 (`amd64.deb`) | `13.5 MB` | [下载 DEB](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.9/Zipp_1.1.9_amd64.deb) | [官方下载](https://downapp.zippdesk.com/releases/Zipp_1.1.9_amd64.deb) | Debian / Ubuntu 图形桌面客户端 |
-| **Linux** | 桌面版压缩包 (`linux_amd64.tar.gz`) | `19.8 MB` | [下载 TAR.GZ](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.9/Zipp_1.1.9_linux_amd64.tar.gz) | [官方下载](https://downapp.zippdesk.com/releases/Zipp_1.1.9_linux_amd64.tar.gz) | 通用 Linux x86_64 桌面二进制程序 |
-| **Linux 服务器** | 无头服务端代理 (`x86_64`) | `23.3 MB` | [下载 x86_64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.9/zipp-agent-linux-x86_64) | [官方下载](https://downapp.zippdesk.com/releases/zipp-agent-linux-x86_64) | 适合云服务器与无显示器主机无人值守 |
-| **Linux 服务器** | 无头服务端代理 (`aarch64`) | `19.3 MB` | [下载 ARM64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.9/zipp-agent-linux-aarch64) | [官方下载](https://downapp.zippdesk.com/releases/zipp-agent-linux-aarch64) | 适合 ARM64 云主机与树莓派等设备 |
-| **Linux 服务器** | 一键安装脚本 (`install-linux.sh`) | `5.8 KB` | [下载脚本](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.9/install-linux.sh) | [官方下载](https://downapp.zippdesk.com/releases/install-linux.sh) | 自动配置系统后台服务与开机自启 |
-| **Android** | 安卓客户端 (`arm64.apk`) | `7.7 MB` | [下载 APK](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.9/Zipp_1.1.9_arm64.apk) | [官方下载](https://downapp.zippdesk.com/releases/Zipp_1.1.9_arm64.apk) | 兼容新款与老版本安卓系统手机和平板 |
-| **iOS** | iOS 签名包 (`ios.ipa`) | `4.1 MB` | [下载 IPA](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.9/Zipp_1.1.9_ios.ipa) | [官方下载](https://downapp.zippdesk.com/releases/Zipp_1.1.9_ios.ipa) | iOS 13.0+ 签名包（TestFlight Apple ID `6844408887`） |
+| **macOS** | Apple Silicon 安装包 (`.dmg`) | `26.0 MB` | [下载 DMG](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.10/Zipp_1.1.10_aarch64.dmg) | [官方下载](https://downapp.zippdesk.com/releases/Zipp_1.1.10_aarch64.dmg) | macOS 13.0+，已完成 Developer ID 签名与 Apple 公证 |
+| **macOS** | 应用归档包 (`.app.tar.gz`) | `23.4 MB` | [下载归档包](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.10/Zipp_1.1.10_aarch64.app.tar.gz) | [官方下载](https://downapp.zippdesk.com/releases/Zipp_1.1.10_aarch64.app.tar.gz) | Apple Silicon `.app` 独立应用包 |
+| **Windows** | 64 位安装版 (`-setup.exe`) | `12.8 MB` | [下载安装版](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.10/Zipp_1.1.10_x64-setup.exe) | [官方下载](https://downapp.zippdesk.com/releases/Zipp_1.1.10_x64-setup.exe) | Windows 10 / 11（64 位）标准安装程序 |
+| **Windows** | 64 位绿色免安装版 (`-portable.exe`) | `51.7 MB` | [下载绿色版](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.10/Zipp_1.1.10_x64-portable.exe) | [官方下载](https://downapp.zippdesk.com/releases/Zipp_1.1.10_x64-portable.exe) | 免安装单文件便携版，即点即用 |
+| **Linux** | Ubuntu / Debian 桌面版 (`amd64.deb`) | `13.5 MB` | [下载 DEB](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.10/Zipp_1.1.10_amd64.deb) | [官方下载](https://downapp.zippdesk.com/releases/Zipp_1.1.10_amd64.deb) | Debian / Ubuntu 图形桌面客户端 |
+| **Linux** | 桌面版压缩包 (`linux_amd64.tar.gz`) | `19.8 MB` | [下载 TAR.GZ](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.10/Zipp_1.1.10_linux_amd64.tar.gz) | [官方下载](https://downapp.zippdesk.com/releases/Zipp_1.1.10_linux_amd64.tar.gz) | 通用 Linux x86_64 桌面二进制程序 |
+| **Linux 服务器** | 无头服务端代理 (`x86_64`) | `23.3 MB` | [下载 x86_64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.10/zipp-agent-linux-x86_64) | [官方下载](https://downapp.zippdesk.com/releases/zipp-agent-linux-x86_64) | 适合云服务器与无显示器主机无人值守 |
+| **Linux 服务器** | 无头服务端代理 (`aarch64`) | `19.3 MB` | [下载 ARM64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.10/zipp-agent-linux-aarch64) | [官方下载](https://downapp.zippdesk.com/releases/zipp-agent-linux-aarch64) | 适合 ARM64 云主机与树莓派等设备 |
+| **Linux 服务器** | 一键安装脚本 (`install-linux.sh`) | `5.8 KB` | [下载脚本](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.10/install-linux.sh) | [官方下载](https://downapp.zippdesk.com/releases/install-linux.sh) | 自动配置系统后台服务与开机自启 |
+| **Android** | 安卓客户端 (`arm64.apk`) | `7.7 MB` | [下载 APK](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.10/Zipp_1.1.10_arm64.apk) | [官方下载](https://downapp.zippdesk.com/releases/Zipp_1.1.10_arm64.apk) | 兼容新款与老版本安卓系统手机和平板 |
+| **iOS** | iOS 签名包 (`ios.ipa`) | `4.1 MB` | [下载 IPA](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.10/Zipp_1.1.10_ios.ipa) | [官方下载](https://downapp.zippdesk.com/releases/Zipp_1.1.10_ios.ipa) | iOS 13.0+ 签名包（TestFlight Apple ID `6844408887`） |
 
 ---
 
-## `v1.1.9` 更新亮点
+## `v1.1.10` 更新亮点
 
-- **独立私有网络侧边栏入口**：将私有网络提升为一级菜单入口，直观呈现已组网设备统计、在线设备一键组建并直达成员设备。
-- **「我的设备」行内虚拟 IP 标签**：在设备列表行内直接展示所属私有网络与虚拟 IP，点击即可复制并快速跳转私有网络总览。
-- **实时工作区任务卡片精修**：自动净化任务标题与摘要、高亮显示所属项目标签，并支持一键复制项目目录路径。
+- **工作区按项目折叠分组视图**：实时工作区中心任务按项目目录折叠分组，配备 AI 工具图标与实时状态灯，支持一键全部展开/收起及快速接管终端。
+- **可定制工作区提示音反馈**：内置 Chime、Soft Bell、Pulse 三种提示音，支持按提醒/完成/全部动态过滤、音量调节与即时试听。
+- **更干净的任务标题净化**：进一步过滤内部上下文标签，任务进展展示更清晰直观。
 
-查看全部 33 次迭代更新日志：[`CHANGELOG.md`](CHANGELOG.md) 或 [www.zippdesk.com/changelog](https://www.zippdesk.com/changelog)。
+查看全部 34 次迭代更新日志：[`CHANGELOG.md`](CHANGELOG.md) 或 [www.zippdesk.com/changelog](https://www.zippdesk.com/changelog)。
 
 ---
 
@@ -108,14 +108,14 @@
 curl -fsSL https://downapp.zippdesk.com/releases/install-linux.sh | bash -s -- --name "prod-01"
 ```
 
-**Windows 绿色免安装版：** 直接下载运行 `Zipp_1.1.9_x64-portable.exe`，无需管理员安装流程。
+**Windows 绿色免安装版：** 直接下载运行 `Zipp_1.1.10_x64-portable.exe`，无需管理员安装流程。
 
 **校验 SHA-256（macOS / Linux）：**
 
 ```bash
-shasum -a 256 Zipp_1.1.9_aarch64.dmg
+shasum -a 256 Zipp_1.1.10_aarch64.dmg
 # 或使用官方校验清单
-sha256sum -c v1.1.9-SHA256SUMS.txt --ignore-missing
+sha256sum -c v1.1.10-SHA256SUMS.txt --ignore-missing
 ```
 
 ---
