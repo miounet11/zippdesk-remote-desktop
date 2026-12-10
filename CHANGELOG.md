@@ -1,12 +1,18 @@
 # Zipp Release Notes
 
-- **Latest Version:** `v1.1.4` (`2026-12-09`)
+- **Latest Version:** `v1.1.5` (`2026-12-10`)
 - **First Release:** `v0.1.0` (`2025-02-14`)
-- **Total Releases:** 28 iterations across macOS, Windows, Linux, iOS, Android, and Web
+- **Total Releases:** 29 iterations across macOS, Windows, Linux, iOS, Android, and Web
 
 ---
 
-## `v1.1.4` (2026-12-09) — Latest
+## `v1.1.5` (2026-12-10) — Latest
+
+- Eliminated long-session video memory growth on macOS and iOS for consistently low memory footprint during extended remote desktop work.
+- Smarter background resource management that immediately releases video and graphics memory when minimized, backgrounded, or switching sessions.
+- Improved session reconnect, window switching, and cross-platform playback stability across macOS, Windows, Linux, Android, and iOS.
+
+## `v1.1.4` (2026-12-09)
 
 - Noticeably smoother remote desktop playback with faster crisp startup and higher frame fluidity across macOS and Windows.
 - Snappier mouse and keyboard responsiveness with lower end-to-end control latency during rapid movement and everyday work.
