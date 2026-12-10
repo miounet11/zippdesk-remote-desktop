@@ -1,12 +1,18 @@
 # Zipp Release Notes
 
-- **Latest Version:** `v1.1.6` (`2026-12-10`)
+- **Latest Version:** `v1.1.7` (`2026-12-10`)
 - **First Release:** `v0.1.0` (`2025-02-14`)
-- **Total Releases:** 30 iterations across macOS, Windows, Linux, iOS, Android, and Web
+- **Total Releases:** 31 iterations across macOS, Windows, Linux, iOS, Android, and Web
 
 ---
 
-## `v1.1.6` (2026-12-10) — Latest
+## `v1.1.7` (2026-12-10) — Latest
+
+- Eliminated stuck modifier keys after local shortcuts or window switches so everyday PC text typing never triggers unintended key combinations.
+- Improved custom shortcut recording and shortcut panels with explicit modifier opt-in, instant cancel protection, and guaranteed key release.
+- Automatically clears active virtual modifier keys on mobile when switching back to text input or closing the soft keyboard.
+
+## `v1.1.6` (2026-12-10)
 
 - Introduced the Live Workspace Hub with real-time multi-display topology, active workspace overview, and live task status across your devices.
 - Added instant sidebar badges and notification alerts when remote tasks finish or require your input.
