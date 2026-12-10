@@ -1,12 +1,18 @@
 # Zipp Release Notes
 
-- **Latest Version:** `v1.1.8` (`2026-12-10`)
+- **Latest Version:** `v1.1.9` (`2026-12-10`)
 - **First Release:** `v0.1.0` (`2025-02-14`)
-- **Total Releases:** 32 iterations across macOS, Windows, Linux, iOS, Android, and Web
+- **Total Releases:** 33 iterations across macOS, Windows, Linux, iOS, Android, and Web
 
 ---
 
-## `v1.1.8` (2026-12-10) — Latest
+## `v1.1.9` (2026-12-10) — Latest
+
+- Promoted Private Network to a dedicated top-level sidebar hub with live meshed-device counts, one-click setup for online devices, and quick member navigation.
+- Added inline Private Network virtual IP badges directly in My Devices with one-click copy and a shortcut to your private LAN overview.
+- Refined Live Workspace Hub task cards with cleaner task titles, highlighted project badges, and clickable project directory paths for instant copying.
+
+## `v1.1.8` (2026-12-10)
 
 - Introduced Private Networks in Network Center so you can group your devices into a private virtual LAN with automatic addresses and readable aliases.
 - Added Quick CLI Access with scoped, time-limited temporary security keys across Read-only, Workspace, and Full Terminal permission tiers.
