@@ -29,20 +29,20 @@
 
 ---
 
-## Zipp `v1.1.5` 公式ダウンロード（2026-12-10）
+## Zipp `v1.1.6` 公式ダウンロード（2026-12-10）
 
 | プラットフォーム | ファイル形式 | サイズ | GitHub ミラー | 公式 CDN | 備考 |
 | --- | --- | ---: | --- | --- | --- |
-| **macOS** | Apple Silicon インストーラー (`.dmg`) | `25.9 MB` | [DMG をダウンロード](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/Zipp_1.1.5_aarch64.dmg) | [公式 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.5_aarch64.dmg) | macOS 13.0+、Developer ID 署名 &amp; Apple 公証済み |
-| **macOS** | アプリアーカイブ (`.app.tar.gz`) | `23.3 MB` | [アーカイブをダウンロード](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/Zipp_1.1.5_aarch64.app.tar.gz) | [公式 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.5_aarch64.app.tar.gz) | Apple Silicon 単体アプリバンドル |
-| **Windows** | 64-bit インストーラー (`-setup.exe`) | `12.8 MB` | [Setup をダウンロード](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/Zipp_1.1.5_x64-setup.exe) | [公式 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.5_x64-setup.exe) | Windows 10 / 11 (x64) |
-| **Windows** | 64-bit ポータブル版 (`-portable.exe`) | `51.5 MB` | [ポータブル版](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/Zipp_1.1.5_x64-portable.exe) | [公式 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.5_x64-portable.exe) | インストール不要で即起動 |
-| **Linux** | Ubuntu / Debian (`amd64.deb`) | `13.4 MB` | [DEB をダウンロード](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/Zipp_1.1.5_amd64.deb) | [公式 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.5_amd64.deb) | デスクトップアプリ |
-| **Linux** | デスクトップ Tarball (`linux_amd64.tar.gz`) | `19.7 MB` | [TAR.GZ をダウンロード](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/Zipp_1.1.5_linux_amd64.tar.gz) | [公式 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.5_linux_amd64.tar.gz) | 汎用 x86_64 バイナリ |
-| **Linux サーバー** | ヘッドレスエージェント (`x86_64` / `aarch64`) | `23.3 MB` / `19.3 MB` | [x86_64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/zipp-agent-linux-x86_64) · [ARM64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/zipp-agent-linux-aarch64) | [x86_64](https://downapp.zippdesk.com/releases/zipp-agent-linux-x86_64) · [ARM64](https://downapp.zippdesk.com/releases/zipp-agent-linux-aarch64) | 無人サーバー常駐デーモン |
-| **Linux サーバー** | ワンクリック導入スクリプト (`install-linux.sh`) | `5.8 KB` | [スクリプトをダウンロード](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/install-linux.sh) | [公式 CDN](https://downapp.zippdesk.com/releases/install-linux.sh) | systemd 自動登録対応 |
-| **Android** | ARM64 APK (`arm64.apk`) | `7.7 MB` | [APK をダウンロード](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/Zipp_1.1.5_arm64.apk) | [公式 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.5_arm64.apk) | 旧世代 Android 端末との互換性も強化 |
-| **iOS** | 署名済み IPA (`ios.ipa`) | `4.1 MB` | [IPA をダウンロード](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/Zipp_1.1.5_ios.ipa) | [公式 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.5_ios.ipa) | iOS 13.0+（TestFlight Apple ID `6844408887`） |
+| **macOS** | Apple Silicon インストーラー (`.dmg`) | `25.9 MB` | [DMG をダウンロード](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/Zipp_1.1.6_aarch64.dmg) | [公式 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.6_aarch64.dmg) | macOS 13.0+、Developer ID 署名 &amp; Apple 公証済み |
+| **macOS** | アプリアーカイブ (`.app.tar.gz`) | `23.3 MB` | [アーカイブをダウンロード](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/Zipp_1.1.6_aarch64.app.tar.gz) | [公式 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.6_aarch64.app.tar.gz) | Apple Silicon 単体アプリバンドル |
+| **Windows** | 64-bit インストーラー (`-setup.exe`) | `12.8 MB` | [Setup をダウンロード](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/Zipp_1.1.6_x64-setup.exe) | [公式 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.6_x64-setup.exe) | Windows 10 / 11 (x64) |
+| **Windows** | 64-bit ポータブル版 (`-portable.exe`) | `51.6 MB` | [ポータブル版](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/Zipp_1.1.6_x64-portable.exe) | [公式 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.6_x64-portable.exe) | インストール不要で即起動 |
+| **Linux** | Ubuntu / Debian (`amd64.deb`) | `13.5 MB` | [DEB をダウンロード](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/Zipp_1.1.6_amd64.deb) | [公式 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.6_amd64.deb) | デスクトップアプリ |
+| **Linux** | デスクトップ Tarball (`linux_amd64.tar.gz`) | `19.7 MB` | [TAR.GZ をダウンロード](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/Zipp_1.1.6_linux_amd64.tar.gz) | [公式 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.6_linux_amd64.tar.gz) | 汎用 x86_64 バイナリ |
+| **Linux サーバー** | ヘッドレスエージェント (`x86_64` / `aarch64`) | `23.3 MB` / `19.3 MB` | [x86_64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/zipp-agent-linux-x86_64) · [ARM64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/zipp-agent-linux-aarch64) | [x86_64](https://downapp.zippdesk.com/releases/zipp-agent-linux-x86_64) · [ARM64](https://downapp.zippdesk.com/releases/zipp-agent-linux-aarch64) | 無人サーバー常駐デーモン |
+| **Linux サーバー** | ワンクリック導入スクリプト (`install-linux.sh`) | `5.8 KB` | [スクリプトをダウンロード](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/install-linux.sh) | [公式 CDN](https://downapp.zippdesk.com/releases/install-linux.sh) | systemd 自動登録対応 |
+| **Android** | ARM64 APK (`arm64.apk`) | `7.7 MB` | [APK をダウンロード](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/Zipp_1.1.6_arm64.apk) | [公式 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.6_arm64.apk) | 旧世代 Android 端末との互換性も強化 |
+| **iOS** | 署名済み IPA (`ios.ipa`) | `4.1 MB` | [IPA をダウンロード](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/Zipp_1.1.6_ios.ipa) | [公式 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.6_ios.ipa) | iOS 13.0+（TestFlight Apple ID `6844408887`） |
 
 ---
 

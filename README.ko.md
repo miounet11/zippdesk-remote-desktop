@@ -29,20 +29,20 @@
 
 ---
 
-## Zipp `v1.1.5` 공식 다운로드 (2026-12-10)
+## Zipp `v1.1.6` 공식 다운로드 (2026-12-10)
 
 | 플랫폼 | 패키지 형식 | 크기 | GitHub 미러 | 공식 CDN | 비고 |
 | --- | --- | ---: | --- | --- | --- |
-| **macOS** | Apple Silicon 설치 파일 (`.dmg`) | `25.9 MB` | [DMG 다운로드](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/Zipp_1.1.5_aarch64.dmg) | [공식 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.5_aarch64.dmg) | macOS 13.0+, Developer ID 서명 및 Apple 공증 완료 |
-| **macOS** | 앱 번들 아카이브 (`.app.tar.gz`) | `23.3 MB` | [아카이브 다운로드](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/Zipp_1.1.5_aarch64.app.tar.gz) | [공식 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.5_aarch64.app.tar.gz) | Apple Silicon 독립 실행 `.app` |
-| **Windows** | 64비트 설치 버전 (`-setup.exe`) | `12.8 MB` | [설치 파일 다운로드](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/Zipp_1.1.5_x64-setup.exe) | [공식 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.5_x64-setup.exe) | Windows 10 / 11 (x64) |
-| **Windows** | 64비트 무설치 포터블 (`-portable.exe`) | `51.5 MB` | [포터블 다운로드](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/Zipp_1.1.5_x64-portable.exe) | [공식 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.5_x64-portable.exe) | 설치 없이 바로 실행 |
-| **Linux** | Ubuntu / Debian (`amd64.deb`) | `13.4 MB` | [DEB 다운로드](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/Zipp_1.1.5_amd64.deb) | [공식 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.5_amd64.deb) | 데스크톱 클라이언트 |
-| **Linux** | 데스크톱 압축 파일 (`linux_amd64.tar.gz`) | `19.7 MB` | [TAR.GZ 다운로드](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/Zipp_1.1.5_linux_amd64.tar.gz) | [공식 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.5_linux_amd64.tar.gz) | 범용 x86_64 바이너리 |
-| **Linux 서버** | 헤드리스 에이전트 (`x86_64` / `aarch64`) | `23.3 MB` / `19.3 MB` | [x86_64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/zipp-agent-linux-x86_64) · [ARM64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/zipp-agent-linux-aarch64) | [x86_64](https://downapp.zippdesk.com/releases/zipp-agent-linux-x86_64) · [ARM64](https://downapp.zippdesk.com/releases/zipp-agent-linux-aarch64) | 무인 리눅스 서버 백그라운드 데몬 |
-| **Linux 서버** | 원클릭 설치 스크립트 (`install-linux.sh`) | `5.8 KB` | [스크립트 다운로드](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/install-linux.sh) | [공식 CDN](https://downapp.zippdesk.com/releases/install-linux.sh) | systemd 서비스 자동 구성 |
-| **Android** | ARM64 APK (`arm64.apk`) | `7.7 MB` | [APK 다운로드](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/Zipp_1.1.5_arm64.apk) | [공식 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.5_arm64.apk) | 구형 Android 기기 호환성 개선 |
-| **iOS** | 서명된 IPA (`ios.ipa`) | `4.1 MB` | [IPA 다운로드](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.5/Zipp_1.1.5_ios.ipa) | [공식 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.5_ios.ipa) | iOS 13.0+ (TestFlight Apple ID `6844408887`) |
+| **macOS** | Apple Silicon 설치 파일 (`.dmg`) | `25.9 MB` | [DMG 다운로드](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/Zipp_1.1.6_aarch64.dmg) | [공식 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.6_aarch64.dmg) | macOS 13.0+, Developer ID 서명 및 Apple 공증 완료 |
+| **macOS** | 앱 번들 아카이브 (`.app.tar.gz`) | `23.3 MB` | [아카이브 다운로드](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/Zipp_1.1.6_aarch64.app.tar.gz) | [공식 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.6_aarch64.app.tar.gz) | Apple Silicon 독립 실행 `.app` |
+| **Windows** | 64비트 설치 버전 (`-setup.exe`) | `12.8 MB` | [설치 파일 다운로드](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/Zipp_1.1.6_x64-setup.exe) | [공식 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.6_x64-setup.exe) | Windows 10 / 11 (x64) |
+| **Windows** | 64비트 무설치 포터블 (`-portable.exe`) | `51.6 MB` | [포터블 다운로드](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/Zipp_1.1.6_x64-portable.exe) | [공식 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.6_x64-portable.exe) | 설치 없이 바로 실행 |
+| **Linux** | Ubuntu / Debian (`amd64.deb`) | `13.5 MB` | [DEB 다운로드](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/Zipp_1.1.6_amd64.deb) | [공식 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.6_amd64.deb) | 데스크톱 클라이언트 |
+| **Linux** | 데스크톱 압축 파일 (`linux_amd64.tar.gz`) | `19.7 MB` | [TAR.GZ 다운로드](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/Zipp_1.1.6_linux_amd64.tar.gz) | [공식 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.6_linux_amd64.tar.gz) | 범용 x86_64 바이너리 |
+| **Linux 서버** | 헤드리스 에이전트 (`x86_64` / `aarch64`) | `23.3 MB` / `19.3 MB` | [x86_64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/zipp-agent-linux-x86_64) · [ARM64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/zipp-agent-linux-aarch64) | [x86_64](https://downapp.zippdesk.com/releases/zipp-agent-linux-x86_64) · [ARM64](https://downapp.zippdesk.com/releases/zipp-agent-linux-aarch64) | 무인 리눅스 서버 백그라운드 데몬 |
+| **Linux 서버** | 원클릭 설치 스크립트 (`install-linux.sh`) | `5.8 KB` | [스크립트 다운로드](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/install-linux.sh) | [공식 CDN](https://downapp.zippdesk.com/releases/install-linux.sh) | systemd 서비스 자동 구성 |
+| **Android** | ARM64 APK (`arm64.apk`) | `7.7 MB` | [APK 다운로드](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/Zipp_1.1.6_arm64.apk) | [공식 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.6_arm64.apk) | 구형 Android 기기 호환성 개선 |
+| **iOS** | 서명된 IPA (`ios.ipa`) | `4.1 MB` | [IPA 다운로드](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.6/Zipp_1.1.6_ios.ipa) | [공식 CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.6_ios.ipa) | iOS 13.0+ (TestFlight Apple ID `6844408887`) |
 
 ---
 

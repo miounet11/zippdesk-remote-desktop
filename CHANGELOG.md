@@ -1,12 +1,18 @@
 # Zipp Release Notes
 
-- **Latest Version:** `v1.1.5` (`2026-12-10`)
+- **Latest Version:** `v1.1.6` (`2026-12-10`)
 - **First Release:** `v0.1.0` (`2025-02-14`)
-- **Total Releases:** 29 iterations across macOS, Windows, Linux, iOS, Android, and Web
+- **Total Releases:** 30 iterations across macOS, Windows, Linux, iOS, Android, and Web
 
 ---
 
-## `v1.1.5` (2026-12-10) — Latest
+## `v1.1.6` (2026-12-10) — Latest
+
+- Introduced the Live Workspace Hub with real-time multi-display topology, active workspace overview, and live task status across your devices.
+- Added instant sidebar badges and notification alerts when remote tasks finish or require your input.
+- Faster sharpness refinement brings crisp text and UI clarity sooner after scrolling or moving windows, including over relay connections.
+
+## `v1.1.5` (2026-12-10)
 
 - Eliminated long-session video memory growth on macOS and iOS for consistently low memory footprint during extended remote desktop work.
 - Smarter background resource management that immediately releases video and graphics memory when minimized, backgrounded, or switching sessions.
