@@ -1,12 +1,18 @@
 # Zipp Release Notes
 
-- **Latest Version:** `v1.1.7` (`2026-12-10`)
+- **Latest Version:** `v1.1.8` (`2026-12-10`)
 - **First Release:** `v0.1.0` (`2025-02-14`)
-- **Total Releases:** 31 iterations across macOS, Windows, Linux, iOS, Android, and Web
+- **Total Releases:** 32 iterations across macOS, Windows, Linux, iOS, Android, and Web
 
 ---
 
-## `v1.1.7` (2026-12-10) — Latest
+## `v1.1.8` (2026-12-10) — Latest
+
+- Introduced Private Networks in Network Center so you can group your devices into a private virtual LAN with automatic addresses and readable aliases.
+- Added Quick CLI Access with scoped, time-limited temporary security keys across Read-only, Workspace, and Full Terminal permission tiers.
+- Monitor active command-line and automation sessions in real time and revoke any temporary access key with a single click.
+
+## `v1.1.7` (2026-12-10)
 
 - Eliminated stuck modifier keys after local shortcuts or window switches so everyday PC text typing never triggers unintended key combinations.
 - Improved custom shortcut recording and shortcut panels with explicit modifier opt-in, instant cancel protection, and guaranteed key release.

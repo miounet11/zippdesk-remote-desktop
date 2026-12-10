@@ -29,20 +29,20 @@
 
 ---
 
-## Zipp `v1.1.7` 官方下載（2026-12-10）
+## Zipp `v1.1.8` 官方下載（2026-12-10）
 
 | 平台 | 安裝檔格式 | 檔案大小 | GitHub 鏡像 | 官方 CDN | 備註 |
 | --- | --- | ---: | --- | --- | --- |
-| **macOS** | Apple Silicon 安裝檔 (`.dmg`) | `25.9 MB` | [下載 DMG](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.7/Zipp_1.1.7_aarch64.dmg) | [官方下載](https://downapp.zippdesk.com/releases/Zipp_1.1.7_aarch64.dmg) | macOS 13.0+，已完成 Developer ID 簽章與 Apple 公證 |
-| **macOS** | 應用程式封裝 (`.app.tar.gz`) | `23.3 MB` | [下載封裝檔](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.7/Zipp_1.1.7_aarch64.app.tar.gz) | [官方下載](https://downapp.zippdesk.com/releases/Zipp_1.1.7_aarch64.app.tar.gz) | Apple Silicon 獨立 `.app` |
-| **Windows** | 64 位元安裝版 (`-setup.exe`) | `12.8 MB` | [下載安裝版](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.7/Zipp_1.1.7_x64-setup.exe) | [官方下載](https://downapp.zippdesk.com/releases/Zipp_1.1.7_x64-setup.exe) | Windows 10 / 11 (x64) |
-| **Windows** | 64 位元免安裝版 (`-portable.exe`) | `51.6 MB` | [下載免安裝版](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.7/Zipp_1.1.7_x64-portable.exe) | [官方下載](https://downapp.zippdesk.com/releases/Zipp_1.1.7_x64-portable.exe) | 免安裝單檔執行，隨身碟即可使用 |
-| **Linux** | Ubuntu / Debian (`amd64.deb`) | `13.5 MB` | [下載 DEB](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.7/Zipp_1.1.7_amd64.deb) | [官方下載](https://downapp.zippdesk.com/releases/Zipp_1.1.7_amd64.deb) | Linux 桌面用戶端 |
-| **Linux** | 桌面版壓縮檔 (`linux_amd64.tar.gz`) | `19.7 MB` | [下載 TAR.GZ](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.7/Zipp_1.1.7_linux_amd64.tar.gz) | [官方下載](https://downapp.zippdesk.com/releases/Zipp_1.1.7_linux_amd64.tar.gz) | 通用 x86_64 執行檔 |
-| **Linux 伺服器** | 無頭端代理 (`x86_64` / `aarch64`) | `23.3 MB` / `19.3 MB` | [x86_64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.7/zipp-agent-linux-x86_64) · [ARM64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.7/zipp-agent-linux-aarch64) | [x86_64](https://downapp.zippdesk.com/releases/zipp-agent-linux-x86_64) · [ARM64](https://downapp.zippdesk.com/releases/zipp-agent-linux-aarch64) | 無顯示器伺服器無人值守常駐服務 |
-| **Linux 伺服器** | 一鍵安裝腳本 (`install-linux.sh`) | `5.8 KB` | [下載腳本](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.7/install-linux.sh) | [官方下載](https://downapp.zippdesk.com/releases/install-linux.sh) | 自動設定 systemd 服務 |
-| **Android** | ARM64 安裝套件 (`arm64.apk`) | `7.7 MB` | [下載 APK](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.7/Zipp_1.1.7_arm64.apk) | [官方下載](https://downapp.zippdesk.com/releases/Zipp_1.1.7_arm64.apk) | 強化相容舊版 Android 裝置 |
-| **iOS** | 簽章封裝檔 (`ios.ipa`) | `4.1 MB` | [下載 IPA](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.7/Zipp_1.1.7_ios.ipa) | [官方下載](https://downapp.zippdesk.com/releases/Zipp_1.1.7_ios.ipa) | iOS 13.0+（TestFlight Apple ID `6844408887`） |
+| **macOS** | Apple Silicon 安裝檔 (`.dmg`) | `26.0 MB` | [下載 DMG](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.8/Zipp_1.1.8_aarch64.dmg) | [官方下載](https://downapp.zippdesk.com/releases/Zipp_1.1.8_aarch64.dmg) | macOS 13.0+，已完成 Developer ID 簽章與 Apple 公證 |
+| **macOS** | 應用程式封裝 (`.app.tar.gz`) | `23.4 MB` | [下載封裝檔](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.8/Zipp_1.1.8_aarch64.app.tar.gz) | [官方下載](https://downapp.zippdesk.com/releases/Zipp_1.1.8_aarch64.app.tar.gz) | Apple Silicon 獨立 `.app` |
+| **Windows** | 64 位元安裝版 (`-setup.exe`) | `12.8 MB` | [下載安裝版](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.8/Zipp_1.1.8_x64-setup.exe) | [官方下載](https://downapp.zippdesk.com/releases/Zipp_1.1.8_x64-setup.exe) | Windows 10 / 11 (x64) |
+| **Windows** | 64 位元免安裝版 (`-portable.exe`) | `51.7 MB` | [下載免安裝版](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.8/Zipp_1.1.8_x64-portable.exe) | [官方下載](https://downapp.zippdesk.com/releases/Zipp_1.1.8_x64-portable.exe) | 免安裝單檔執行，隨身碟即可使用 |
+| **Linux** | Ubuntu / Debian (`amd64.deb`) | `13.5 MB` | [下載 DEB](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.8/Zipp_1.1.8_amd64.deb) | [官方下載](https://downapp.zippdesk.com/releases/Zipp_1.1.8_amd64.deb) | Linux 桌面用戶端 |
+| **Linux** | 桌面版壓縮檔 (`linux_amd64.tar.gz`) | `19.8 MB` | [下載 TAR.GZ](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.8/Zipp_1.1.8_linux_amd64.tar.gz) | [官方下載](https://downapp.zippdesk.com/releases/Zipp_1.1.8_linux_amd64.tar.gz) | 通用 x86_64 執行檔 |
+| **Linux 伺服器** | 無頭端代理 (`x86_64` / `aarch64`) | `23.3 MB` / `19.3 MB` | [x86_64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.8/zipp-agent-linux-x86_64) · [ARM64](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.8/zipp-agent-linux-aarch64) | [x86_64](https://downapp.zippdesk.com/releases/zipp-agent-linux-x86_64) · [ARM64](https://downapp.zippdesk.com/releases/zipp-agent-linux-aarch64) | 無顯示器伺服器無人值守常駐服務 |
+| **Linux 伺服器** | 一鍵安裝腳本 (`install-linux.sh`) | `5.8 KB` | [下載腳本](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.8/install-linux.sh) | [官方下載](https://downapp.zippdesk.com/releases/install-linux.sh) | 自動設定 systemd 服務 |
+| **Android** | ARM64 安裝套件 (`arm64.apk`) | `7.7 MB` | [下載 APK](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.8/Zipp_1.1.8_arm64.apk) | [官方下載](https://downapp.zippdesk.com/releases/Zipp_1.1.8_arm64.apk) | 強化相容舊版 Android 裝置 |
+| **iOS** | 簽章封裝檔 (`ios.ipa`) | `4.1 MB` | [下載 IPA](https://github.com/miounet11/zippdesk-remote-desktop/releases/download/v1.1.8/Zipp_1.1.8_ios.ipa) | [官方下載](https://downapp.zippdesk.com/releases/Zipp_1.1.8_ios.ipa) | iOS 13.0+（TestFlight Apple ID `6844408887`） |
 
 ---
 
