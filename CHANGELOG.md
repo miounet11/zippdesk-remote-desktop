@@ -1,12 +1,18 @@
 # Zipp Release Notes
 
-- **Latest Version:** `v1.1.10` (`2026-12-10`)
+- **Latest Version:** `v1.1.11` (`2026-12-11`)
 - **First Release:** `v0.1.0` (`2025-02-14`)
-- **Total Releases:** 34 iterations across macOS, Windows, Linux, iOS, Android, and Web
+- **Total Releases:** 35 iterations across macOS, Windows, Linux, iOS, Android, and Web
 
 ---
 
-## `v1.1.10` (2026-12-10) — Latest
+## `v1.1.11` (2026-12-11) — Latest
+
+- Smoother remote desktop streaming and lower end-to-end latency on both direct and relay connections, with faster frame recovery and jitter-free adaptive tuning.
+- Balanced 60fps default experience with a gentler initial bitrate ramp for faster, stutter-free session startup.
+- Added the new **Clear 2M** fast-and-light quality preset (`2 Mbps`, long edge ≤ 1920) with full 5-language support for bandwidth-conscious workflows.
+
+## `v1.1.10` (2026-12-10)
 
 - Reorganized Live Workspace Hub tasks into collapsible project folders with AI tool badges, live status dots, expand/collapse all controls, and quick terminal takeover.
 - Added customizable Sound Feedback for task prompts, completions, and activity updates with Chime, Soft Bell, and Pulse tone styles, trigger filters, volume control, and instant preview.
