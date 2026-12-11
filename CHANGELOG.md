@@ -1,12 +1,18 @@
 # Zipp Release Notes
 
-- **Latest Version:** `v1.1.11` (`2026-12-11`)
+- **Latest Version:** `v1.1.12` (`2026-12-11`)
 - **First Release:** `v0.1.0` (`2025-02-14`)
-- **Total Releases:** 35 iterations across macOS, Windows, Linux, iOS, Android, and Web
+- **Total Releases:** 36 iterations across macOS, Windows, Linux, iOS, Android, and Web
 
 ---
 
-## `v1.1.11` (2026-12-11) — Latest
+## `v1.1.12` (2026-12-11) — Latest
+
+- Fixed a black-screen startup issue when connecting from macOS to Windows desktops with modern GPUs so video renders immediately after handshake.
+- Upgraded remote shutdown and restart: same-account online PCs now execute directly from desktop device cards, mobile device details, or inside active sessions without waiting for local confirmation.
+- Improved automatic relay escalation during tough cross-network handshakes, mobile frame recovery, and added VIP redeem code support in the mobile billing page.
+
+## `v1.1.11` (2026-12-11)
 
 - Smoother remote desktop streaming and lower end-to-end latency on both direct and relay connections, with faster frame recovery and jitter-free adaptive tuning.
 - Balanced 60fps default experience with a gentler initial bitrate ramp for faster, stutter-free session startup.
