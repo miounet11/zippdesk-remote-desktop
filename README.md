@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/miounet11/zippdesk-remote-desktop/releases"><img src="https://img.shields.io/badge/release-v1.1.17-111827?style=flat-square" alt="Latest Release v1.1.17" /></a>
+  <a href="https://github.com/miounet11/zippdesk-remote-desktop/releases"><img src="https://img.shields.io/badge/release-v1.1.18-111827?style=flat-square" alt="Latest Release v1.1.18" /></a>
   <img src="https://img.shields.io/badge/platforms-macOS%20%7C%20Windows%20%7C%20Linux%20%7C%20Android%20%7C%20iOS-2563eb?style=flat-square" alt="Platforms" />
   <img src="https://img.shields.io/badge/security-Zero--Knowledge%20E2E-059669?style=flat-square" alt="Zero-Knowledge E2E Encryption" />
   <img src="https://img.shields.io/badge/languages-EN%20%C2%B7%20JA%20%C2%B7%20ZH%20%C2%B7%20KO-7c3aed?style=flat-square" alt="5 Languages" />
@@ -38,23 +38,23 @@
 
 ---
 
-## Download Zipp Latest (macOS `v1.1.17` · Windows/Linux `v1.1.14` · Mobile `v1.1.16`)
+## Download Zipp Latest (macOS `v1.1.18` · Windows `v1.1.17` · Linux `v1.1.14` · Mobile `v1.1.18`)
 
 Choose either **GitHub Releases** or the **Official CDN** (`zippdesk.com`). Every file is identical and can be verified against [`checksums/latest-SHA256SUMS.txt`](checksums/latest-SHA256SUMS.txt).
 
 | Platform | Package / Architecture | Size | GitHub Mirror | Official CDN | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| **macOS** | Apple Silicon Installer (`.dmg`, `v1.1.17`) | `26.4 MB` | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.17_aarch64.dmg) | [Download Center](https://www.zippdesk.com/download) | macOS 13.0+, Developer ID signed &amp; Apple notarized |
-| **macOS** | App Bundle Archive (`.app.tar.gz`, `v1.1.17`) | `23.9 MB` | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.17_aarch64.app.tar.gz) | [Download Center](https://www.zippdesk.com/download) | Standalone Apple Silicon `.app` bundle |
-| **Windows** | 64-bit Installer (`-setup.exe`, `v1.1.14`) | `12.9 MB` | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.14_x64-setup.exe) | [Download Center](https://www.zippdesk.com/download) | Windows 10 / 11 (x64) standard NSIS installer |
-| **Windows** | 64-bit Portable (`-portable.exe`, `v1.1.14`) | `51.9 MB` | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.14_x64-portable.exe) | [Download Center](https://www.zippdesk.com/download) | Zero-install portable executable for USB or Scoop |
+| **macOS** | Apple Silicon Installer (`.dmg`, `v1.1.18`) | `25.0 MB` | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.18_aarch64.dmg) | [Download Center](https://www.zippdesk.com/download) | macOS 13.0+, Developer ID signed &amp; Apple notarized |
+| **macOS** | App Bundle Archive (`.app.tar.gz`, `v1.1.18`) | `23.3 MB` | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.18_aarch64.app.tar.gz) | [Download Center](https://www.zippdesk.com/download) | Standalone Apple Silicon `.app` bundle |
+| **Windows** | 64-bit Installer (`-setup.exe`, `v1.1.17`) | `319.0 MB` | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.17_x64-setup.exe) | [Download Center](https://www.zippdesk.com/download) | Windows 10 / 11 (x64) standard NSIS installer |
+| **Windows** | 64-bit Portable (`-portable.exe`, `v1.1.17`) | `76.1 MB` | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.17_x64-portable.exe) | [Download Center](https://www.zippdesk.com/download) | Zero-install portable executable for USB or Scoop |
 | **Linux** | Debian / Ubuntu (`amd64.deb`, `v1.1.14`) | `13.6 MB` | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.14_amd64.deb) | [Download Center](https://www.zippdesk.com/download) | Desktop app with app-menu launcher |
 | **Linux** | Desktop Tarball (`linux_amd64.tar.gz`, `v1.1.14`) | `19.8 MB` | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.14_linux_amd64.tar.gz) | [Download Center](https://www.zippdesk.com/download) | Universal Linux x86_64 desktop binary |
 | **Linux Server** | Headless Agent (`x86_64`, `v1.1.14`) | `23.3 MB` | [Official CDN](https://downapp.zippdesk.com/releases/zipp-agent-linux-x86_64) | [Download Center](https://www.zippdesk.com/download) | Unattended headless server daemon |
 | **Linux Server** | Headless Agent (`aarch64`, `v1.1.14`) | `19.3 MB` | [Official CDN](https://downapp.zippdesk.com/releases/zipp-agent-linux-aarch64) | [Download Center](https://www.zippdesk.com/download) | ARM64 cloud VMs, SBCs &amp; edge nodes |
 | **Linux Server** | One-Click Install Script (`.sh`) | `5.8 KB` | [Official CDN](https://downapp.zippdesk.com/releases/install-linux.sh) | [Download Center](https://www.zippdesk.com/download) | Automated systemd service setup |
-| **Android** | ARM64 Package (`arm64.apk`, `v1.1.16`) | `7.7 MB` | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.16_arm64.apk) | [Download Center](https://www.zippdesk.com/download) | Android ARM64 APK |
-| **iOS** | Signed Package (`ios.ipa`, `v1.1.16`) | `4.1 MB` | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.16_ios.ipa) | [Download Center](https://www.zippdesk.com/download) | iOS 13.0+ (TestFlight) |
+| **Android** | ARM64 Package (`arm64.apk`, `v1.1.18`) | `8.1 MB` | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.18_arm64.apk) | [Download Center](https://www.zippdesk.com/download) | Android ARM64 APK |
+| **iOS** | Signed Package (`ios.ipa`, `v1.1.18`) | `4.3 MB` | [Official CDN](https://downapp.zippdesk.com/releases/Zipp_1.1.18_ios.ipa) | [Download Center](https://www.zippdesk.com/download) | iOS 13.0+ (TestFlight) |
 
 ### Package Manager Installation (Homebrew / Scoop)
 
