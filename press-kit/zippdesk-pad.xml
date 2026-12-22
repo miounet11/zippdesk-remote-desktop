@@ -23,10 +23,10 @@
     </Support_Info>
   </Company_Info>
   <Program_Info>
-    <Program_Name>Zipp Remote Desktop (ZippDesk)</Program_Name>
-    <Program_Version>1.1.14</Program_Version>
+    <Program_Name>ZippDesk</Program_Name>
+    <Program_Version>1.1.17</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
-    <Program_Release_Day>13</Program_Release_Day>
+    <Program_Release_Day>20</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0.00</Program_Cost_Dollars>
     <Program_Cost_Other_Code>USD</Program_Cost_Other_Code>
@@ -37,15 +37,15 @@
     <Program_OS_Support>Windows 10, Windows 11, Mac OS X, Linux, Android, iPhone, iPad</Program_OS_Support>
     <Program_Language>English,Japanese,ChineseSimplified,ChineseTraditional,Korean</Program_Language>
     <File_Info>
-      <Filename_Versioned>Zipp_1.1.14_x64-setup.exe</Filename_Versioned>
-      <File_Size_Bytes>13501971</File_Size_Bytes>
-      <File_Size_K>13186</File_Size_K>
-      <File_Size_MB>12.9</File_Size_MB>
+      <Filename_Versioned>Zipp_1.1.17_x64-setup.exe</Filename_Versioned>
+      <File_Size_Bytes>319044448</File_Size_Bytes>
+      <File_Size_K>311567</File_Size_K>
+      <File_Size_MB>304.3</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
     </Expire_Info>
-    <Program_Change_Info>Per-platform releases: macOS (Apple silicon) 1.1.17 (2026-12-20); Windows x64 1.1.14 and Linux 1.1.14 (2026-12-13); Android and iOS 1.1.16. Windows SHA-256 8f4ed501b0904d08a61b47a4608a15883064dbea805c42f12680538bd79d9b62.</Program_Change_Info>
+    <Program_Change_Info>Per-platform releases (catalog checked 2026-12-22): macOS (Apple silicon), Android and iOS 1.1.18; Windows x64 1.1.17 (installer and portable); Linux desktop and Linux headless agent 1.1.14. Windows SHA-256 ebe57349e292b37c677283b2d263bec825cb72fbba773a73b14ed270e5833c7c.</Program_Change_Info>
     <Program_Category_Class>Network &amp; Internet::Remote Computing</Program_Category_Class>
     <Program_Specific_Category>Remote Desktop / Remote Access</Program_Specific_Category>
     <Program_System_Requirements>Windows 10/11 x64; macOS on Apple silicon; Linux x86_64 desktop (deb or tar.gz); Linux headless agent x86_64/ARM64; Android ARM64; iOS/iPadOS via TestFlight. Internet connection required.</Program_System_Requirements>
@@ -60,9 +60,9 @@
       <Application_XML_File_URL>https://raw.githubusercontent.com/miounet11/zippdesk-remote-desktop/main/press-kit/zippdesk-pad.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://downapp.zippdesk.com/releases/Zipp_1.1.14_x64-setup.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://downapp.zippdesk.com/releases/Zipp_1.1.17_x64-setup.exe</Primary_Download_URL>
       <Secondary_Download_URL>https://www.zippdesk.com/download</Secondary_Download_URL>
-      <Additional_Download_URL_1>https://downapp.zippdesk.com/releases/Zipp_1.1.17_aarch64.dmg</Additional_Download_URL_1>
+      <Additional_Download_URL_1>https://downapp.zippdesk.com/releases/Zipp_1.1.18_aarch64.dmg</Additional_Download_URL_1>
       <Additional_Download_URL_2>https://downapp.zippdesk.com/releases/Zipp_1.1.14_amd64.deb</Additional_Download_URL_2>
     </Download_URLs>
   </Web_Info>
@@ -71,9 +71,9 @@
       <Keywords>remote desktop, remote access, 4K remote desktop, low latency, game streaming, remote gaming, file transfer, remote terminal, Linux headless, multi-monitor, end-to-end encryption</Keywords>
       <Char_Desc_45>Low-latency 4K remote desktop, work and play</Char_Desc_45>
       <Char_Desc_80>Sub-20ms 4K remote desktop with zero-knowledge end-to-end encryption.</Char_Desc_80>
-      <Char_Desc_250>Zipp is a cross-platform remote desktop for macOS, Windows, Linux, Android and iOS. Stream up to 4K at 120/144 FPS with end-to-end encryption for remote gaming, multi-screen office work, file transfer and remote coding.</Char_Desc_250>
-      <Char_Desc_450>Zipp is a low-latency remote desktop for macOS, Windows, Linux, Android and iOS/iPadOS. It streams up to 4K at 120/144 FPS with zero-knowledge end-to-end encryption. Gamers can play PC games remotely, office users get multi-monitor sessions, privacy blackout and file transfer, and developers get a remote terminal, Linux headless agent and scoped API keys.</Char_Desc_450>
-      <Char_Desc_2000>Zipp (ZippDesk) is a cross-platform remote desktop from Zipp Labs Inc. for macOS, Windows, Linux, Android and iOS/iPadOS. It is built for low-latency, high-resolution remote access and protects every session with zero-knowledge end-to-end encryption (X25519 key exchange, ChaCha20-Poly1305, interactive SAS fingerprint check).
+      <Char_Desc_250>ZippDesk is a cross-platform remote desktop for macOS, Windows, Linux, Android and iOS. Stream up to 4K at 120/144 FPS with end-to-end encryption for remote gaming, multi-screen office work, file transfer and remote coding.</Char_Desc_250>
+      <Char_Desc_450>ZippDesk is a low-latency remote desktop for macOS, Windows, Linux, Android and iOS/iPadOS. It streams up to 4K at 120/144 FPS with zero-knowledge end-to-end encryption. Gamers can play PC games remotely, office users get multi-monitor sessions, privacy blackout and file transfer, and developers get a remote terminal, Linux headless agent and scoped API keys.</Char_Desc_450>
+      <Char_Desc_2000>ZippDesk is a cross-platform remote desktop from Zipp Labs Inc. for macOS, Windows, Linux, Android and iOS/iPadOS. It is built for low-latency, high-resolution remote access and protects every session with zero-knowledge end-to-end encryption (X25519 key exchange, ChaCha20-Poly1305, interactive SAS fingerprint check).
 
 Gaming: stream your gaming PC at up to 4K 120/144 FPS with adaptive pacing, low-latency stereo audio, and a mobile workbench with gamepad mapping, so you can play PC games or check on a game from a phone, tablet or laptop.
 
@@ -83,7 +83,7 @@ Coding and DevOps: built-in encrypted remote shell next to the desktop, sharp te
 
 Network and security: direct P2P first, encrypted QUIC relay when needed, TOTP two-factor authentication, zero ads.
 
-Platforms: macOS (Apple silicon) 1.1.17, Windows x64 1.1.14 (installer and portable), Linux desktop 1.1.14 (deb and tar.gz), Linux headless agent 1.1.14, Android 1.1.16, iOS/iPadOS 1.1.16 (TestFlight).
+Platforms: macOS (Apple silicon) 1.1.18, Windows x64 1.1.17 (installer and portable), Linux desktop 1.1.14 (deb and tar.gz), Linux headless agent 1.1.14, Android 1.1.18, iOS/iPadOS 1.1.18 (TestFlight).
 
 Pricing: Free forever tier (3 devices, 1080p 60 FPS). Pro $3.49/month, Performance $13.90/month, Team $6.99/seat/month, single-term billing without forced auto-renewal. Every new account gets a 90-day Performance trial with no credit card.
 
@@ -92,10 +92,10 @@ Download: https://www.zippdesk.com/download</Char_Desc_2000>
     <ChineseSimplified>
       <Keywords>远程桌面, 远程控制, 4K 远程桌面, 低延迟, 远程游戏, 文件传输, 远程终端, Linux 无头服务器, 多显示器, 端到端加密</Keywords>
       <Char_Desc_45>面向游戏、办公与开发的低延迟 4K 远程桌面</Char_Desc_45>
-      <Char_Desc_80>Zipp：低于 20ms 的 4K 远程桌面，零知识端到端加密，支持 macOS、Windows、Linux、Android、iOS。</Char_Desc_80>
-      <Char_Desc_250>Zipp 是跨平台远程桌面软件，支持 macOS、Windows、Linux、Android 与 iOS。最高 4K 120/144 FPS 串流，零知识端到端加密，适合远程玩电脑游戏、多屏办公与文件传输、远程终端与 Linux 无头服务器运维。</Char_Desc_250>
-      <Char_Desc_450>Zipp 是面向全球用户的低延迟远程桌面，支持 macOS、Windows、Linux、Android 和 iOS/iPadOS。最高 4K 120/144 FPS 自适应串流，零知识端到端加密。游戏玩家可远程串流电脑游戏；办公用户可用多显示器会话、隐私黑屏和双栏文件传输；开发者可用远程终端、Linux 无头 Agent 和受限 API Key。免费版永久可用，新账号自动获得 90 天 Performance 试用。</Char_Desc_450>
-      <Char_Desc_2000>Zipp（ZippDesk）是 Zipp Labs Inc. 推出的跨平台远程桌面，支持 macOS、Windows、Linux、Android 与 iOS/iPadOS，主打低延迟、高分辨率远程访问，并使用零知识端到端加密（X25519 密钥交换、ChaCha20-Poly1305、SAS 指纹核对）保护每一次会话。
+      <Char_Desc_80>ZippDesk：低于 20ms 的 4K 远程桌面，零知识端到端加密，支持 macOS、Windows、Linux、Android、iOS。</Char_Desc_80>
+      <Char_Desc_250>ZippDesk 是跨平台远程桌面软件，支持 macOS、Windows、Linux、Android 与 iOS。最高 4K 120/144 FPS 串流，零知识端到端加密，适合远程玩电脑游戏、多屏办公与文件传输、远程终端与 Linux 无头服务器运维。</Char_Desc_250>
+      <Char_Desc_450>ZippDesk 是面向全球用户的低延迟远程桌面，支持 macOS、Windows、Linux、Android 和 iOS/iPadOS。最高 4K 120/144 FPS 自适应串流，零知识端到端加密。游戏玩家可远程串流电脑游戏；办公用户可用多显示器会话、隐私黑屏和双栏文件传输；开发者可用远程终端、Linux 无头 Agent 和受限 API Key。免费版永久可用，新账号自动获得 90 天 Performance 试用。</Char_Desc_450>
+      <Char_Desc_2000>ZippDesk是 Zipp Labs Inc. 推出的跨平台远程桌面，支持 macOS、Windows、Linux、Android 与 iOS/iPadOS，主打低延迟、高分辨率远程访问，并使用零知识端到端加密（X25519 密钥交换、ChaCha20-Poly1305、SAS 指纹核对）保护每一次会话。
 
 游戏：最高 4K 120/144 FPS 自适应串流，低延迟立体声音频，手机/平板端工作台支持手柄映射，可以用手机、平板或笔记本远程玩电脑游戏或查看游戏状态。
 
@@ -105,7 +105,7 @@ Download: https://www.zippdesk.com/download</Char_Desc_2000>
 
 网络与安全：优先 P2P 直连，必要时走加密 QUIC 中继；支持 TOTP 两步验证；零广告。
 
-平台版本：macOS（Apple 芯片）1.1.17，Windows x64 1.1.14（安装版与便携版），Linux 桌面 1.1.14（deb 与 tar.gz），Linux 无头 Agent 1.1.14，Android 1.1.16，iOS/iPadOS 1.1.16（TestFlight）。
+平台版本：macOS（Apple 芯片）1.1.18，Windows x64 1.1.17（安装版与便携版），Linux 桌面 1.1.14（deb 与 tar.gz），Linux 无头 Agent 1.1.14，Android 1.1.18，iOS/iPadOS 1.1.18（TestFlight）。
 
 价格：免费版永久可用（3 台设备、1080p 60 FPS）；Pro 3.49 美元/月，Performance 13.90 美元/月，Team 6.99 美元/席/月，单期购买、不强制自动续费。新账号自动获得 90 天 Performance 试用，无需信用卡。
 
@@ -113,27 +113,27 @@ Download: https://www.zippdesk.com/download</Char_Desc_2000>
     </ChineseSimplified>
   </Program_Descriptions>
   <Publisher_Platform_Files>
-    <Note>Extension block (not part of core PAD 4.0). Sizes and SHA-256 were verified by downloading each official file on 2026-12-21.</Note>
+    <Note>Extension block (not part of core PAD 4.0). Sizes and SHA-256 were verified by downloading each official file on 2026-12-22.</Note>
     <File>
       <Platform>Windows x64 installer</Platform>
-      <Version>1.1.14</Version>
-      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.14_x64-setup.exe</URL>
-      <Size_Bytes>13501971</Size_Bytes>
-      <SHA256>8f4ed501b0904d08a61b47a4608a15883064dbea805c42f12680538bd79d9b62</SHA256>
+      <Version>1.1.17</Version>
+      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.17_x64-setup.exe</URL>
+      <Size_Bytes>319044448</Size_Bytes>
+      <SHA256>ebe57349e292b37c677283b2d263bec825cb72fbba773a73b14ed270e5833c7c</SHA256>
     </File>
     <File>
       <Platform>Windows x64 portable</Platform>
-      <Version>1.1.14</Version>
-      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.14_x64-portable.exe</URL>
-      <Size_Bytes>54397952</Size_Bytes>
-      <SHA256>76077479b8edb41d8e596a283a80cef27bd3342878d7ee66e2fdd05f464afff8</SHA256>
+      <Version>1.1.17</Version>
+      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.17_x64-portable.exe</URL>
+      <Size_Bytes>76138984</Size_Bytes>
+      <SHA256>eb2ab0a26257a0e6fc69783e075c4895a114df2dd98ab8514dba750cffeb7eb1</SHA256>
     </File>
     <File>
       <Platform>macOS Apple silicon DMG</Platform>
-      <Version>1.1.17</Version>
-      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.17_aarch64.dmg</URL>
-      <Size_Bytes>27696996</Size_Bytes>
-      <SHA256>d08d6869e4fc6d61df9ebb416a26b408c064d4cd17d3ffb106ac5281f9c391db</SHA256>
+      <Version>1.1.18</Version>
+      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.18_aarch64.dmg</URL>
+      <Size_Bytes>24981441</Size_Bytes>
+      <SHA256>dc28c75f95fd36e39edcec4f12e1c6c41ae3e271fcf21242594c958bf8d561c1</SHA256>
     </File>
     <File>
       <Platform>Linux x86_64 deb</Platform>
@@ -165,17 +165,17 @@ Download: https://www.zippdesk.com/download</Char_Desc_2000>
     </File>
     <File>
       <Platform>Android ARM64 APK</Platform>
-      <Version>1.1.16</Version>
-      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.16_arm64.apk</URL>
+      <Version>1.1.18</Version>
+      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.18_arm64.apk</URL>
       <Size_Bytes>8120917</Size_Bytes>
-      <SHA256>ccd56ae0240af99a1928931d5e28996c5f4d0c6750f9edfd151fe397359cd3f0</SHA256>
+      <SHA256>95f7326727c8ceeebc17a325104d734c996251e966be67fb6ece1fc47a861193</SHA256>
     </File>
     <File>
       <Platform>iOS IPA (TestFlight distribution)</Platform>
-      <Version>1.1.16</Version>
-      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.16_ios.ipa</URL>
-      <Size_Bytes>4343129</Size_Bytes>
-      <SHA256>a77ed1d3c9153f3462a44c0c72007894091934d6aac6d252168579dd38ff50b7</SHA256>
+      <Version>1.1.18</Version>
+      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.18_ios.ipa</URL>
+      <Size_Bytes>4343507</Size_Bytes>
+      <SHA256>c421fe5198c91c843b7448684c18cbe6f134f02eb46ee12acc3560e416ca04de</SHA256>
     </File>
   </Publisher_Platform_Files>
   <Publisher_Screenshots>

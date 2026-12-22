@@ -1,4 +1,4 @@
-# Zipp (ZippDesk) Latest SHA-256 Checksums (2026-12-21)
+# ZippDesk Latest SHA-256 Checksums (2026-12-22)
 dc28c75f95fd36e39edcec4f12e1c6c41ae3e271fcf21242594c958bf8d561c1  Zipp_1.1.18_aarch64.dmg
 c6232792739bc5b0d1f666f6ed18b5eba1eee7cd3086e1ced856132a93d634cb  Zipp_1.1.18_aarch64.app.tar.gz
 ebe57349e292b37c677283b2d263bec825cb72fbba773a73b14ed270e5833c7c  Zipp_1.1.17_x64-setup.exe
