@@ -24,9 +24,9 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>ZippDesk</Program_Name>
-    <Program_Version>1.1.17</Program_Version>
+    <Program_Version>1.1.21</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
-    <Program_Release_Day>20</Program_Release_Day>
+    <Program_Release_Day>24</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0.00</Program_Cost_Dollars>
     <Program_Cost_Other_Code>USD</Program_Cost_Other_Code>
@@ -37,15 +37,15 @@
     <Program_OS_Support>Windows 10, Windows 11, Mac OS X, Linux, Android, iPhone, iPad</Program_OS_Support>
     <Program_Language>English,Japanese,ChineseSimplified,ChineseTraditional,Korean</Program_Language>
     <File_Info>
-      <Filename_Versioned>Zipp_1.1.17_x64-setup.exe</Filename_Versioned>
-      <File_Size_Bytes>319044448</File_Size_Bytes>
-      <File_Size_K>311567</File_Size_K>
-      <File_Size_MB>304.3</File_Size_MB>
+      <Filename_Versioned>Zipp_1.1.21_x64-setup.exe</Filename_Versioned>
+      <File_Size_Bytes>318222568</File_Size_Bytes>
+      <File_Size_K>310764</File_Size_K>
+      <File_Size_MB>303.5</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
     </Expire_Info>
-    <Program_Change_Info>Per-platform releases (catalog checked 2026-12-22): macOS (Apple silicon), Android and iOS 1.1.18; Windows x64 1.1.17 (installer and portable); Linux desktop and Linux headless agent 1.1.14. Windows SHA-256 ebe57349e292b37c677283b2d263bec825cb72fbba773a73b14ed270e5833c7c.</Program_Change_Info>
+    <Program_Change_Info>Per-platform releases (catalog checked 2026-12-24): macOS (Apple silicon), Windows x64 (installer and portable), Android and iOS 1.1.21; Linux desktop and Linux headless agent 1.1.14. Windows SHA-256 12051bf9e77445ea57d28140a884f06d5ce41b9f64fcbcb269d521b43f811239.</Program_Change_Info>
     <Program_Category_Class>Network &amp; Internet::Remote Computing</Program_Category_Class>
     <Program_Specific_Category>Remote Desktop / Remote Access</Program_Specific_Category>
     <Program_System_Requirements>Windows 10/11 x64; macOS on Apple silicon; Linux x86_64 desktop (deb or tar.gz); Linux headless agent x86_64/ARM64; Android ARM64; iOS/iPadOS via TestFlight. Internet connection required.</Program_System_Requirements>
@@ -60,9 +60,9 @@
       <Application_XML_File_URL>https://raw.githubusercontent.com/miounet11/zippdesk-remote-desktop/main/press-kit/zippdesk-pad.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://downapp.zippdesk.com/releases/Zipp_1.1.17_x64-setup.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://downapp.zippdesk.com/releases/Zipp_1.1.21_x64-setup.exe</Primary_Download_URL>
       <Secondary_Download_URL>https://www.zippdesk.com/download</Secondary_Download_URL>
-      <Additional_Download_URL_1>https://downapp.zippdesk.com/releases/Zipp_1.1.18_aarch64.dmg</Additional_Download_URL_1>
+      <Additional_Download_URL_1>https://downapp.zippdesk.com/releases/Zipp_1.1.21_aarch64.dmg</Additional_Download_URL_1>
       <Additional_Download_URL_2>https://downapp.zippdesk.com/releases/Zipp_1.1.14_amd64.deb</Additional_Download_URL_2>
     </Download_URLs>
   </Web_Info>
@@ -83,7 +83,7 @@ Coding and DevOps: built-in encrypted remote shell next to the desktop, sharp te
 
 Network and security: direct P2P first, encrypted QUIC relay when needed, TOTP two-factor authentication, zero ads.
 
-Platforms: macOS (Apple silicon) 1.1.18, Windows x64 1.1.17 (installer and portable), Linux desktop 1.1.14 (deb and tar.gz), Linux headless agent 1.1.14, Android 1.1.18, iOS/iPadOS 1.1.18 (TestFlight).
+Platforms: macOS (Apple silicon) 1.1.21, Windows x64 1.1.21 (installer and portable), Linux desktop 1.1.14 (deb and tar.gz), Linux headless agent 1.1.14, Android 1.1.21, iOS/iPadOS 1.1.21 (TestFlight).
 
 Pricing: Free forever tier (3 devices, 1080p 60 FPS). Pro $3.49/month, Performance $13.90/month, Team $6.99/seat/month, single-term billing without forced auto-renewal. Every new account gets a 90-day Performance trial with no credit card.
 
@@ -105,7 +105,7 @@ Download: https://www.zippdesk.com/download</Char_Desc_2000>
 
 网络与安全：优先 P2P 直连，必要时走加密 QUIC 中继；支持 TOTP 两步验证；零广告。
 
-平台版本：macOS（Apple 芯片）1.1.18，Windows x64 1.1.17（安装版与便携版），Linux 桌面 1.1.14（deb 与 tar.gz），Linux 无头 Agent 1.1.14，Android 1.1.18，iOS/iPadOS 1.1.18（TestFlight）。
+平台版本：macOS（Apple 芯片）1.1.21，Windows x64 1.1.21（安装版与便携版），Linux 桌面 1.1.14（deb 与 tar.gz），Linux 无头 Agent 1.1.14，Android 1.1.21，iOS/iPadOS 1.1.21（TestFlight）。
 
 价格：免费版永久可用（3 台设备、1080p 60 FPS）；Pro 3.49 美元/月，Performance 13.90 美元/月，Team 6.99 美元/席/月，单期购买、不强制自动续费。新账号自动获得 90 天 Performance 试用，无需信用卡。
 
@@ -113,27 +113,27 @@ Download: https://www.zippdesk.com/download</Char_Desc_2000>
     </ChineseSimplified>
   </Program_Descriptions>
   <Publisher_Platform_Files>
-    <Note>Extension block (not part of core PAD 4.0). Sizes and SHA-256 were verified by downloading each official file on 2026-12-22.</Note>
+    <Note>Extension block (not part of core PAD 4.0). Sizes and SHA-256 were verified by downloading each official file on 2026-12-24.</Note>
     <File>
       <Platform>Windows x64 installer</Platform>
-      <Version>1.1.17</Version>
-      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.17_x64-setup.exe</URL>
-      <Size_Bytes>319044448</Size_Bytes>
-      <SHA256>ebe57349e292b37c677283b2d263bec825cb72fbba773a73b14ed270e5833c7c</SHA256>
+      <Version>1.1.21</Version>
+      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.21_x64-setup.exe</URL>
+      <Size_Bytes>318222568</Size_Bytes>
+      <SHA256>12051bf9e77445ea57d28140a884f06d5ce41b9f64fcbcb269d521b43f811239</SHA256>
     </File>
     <File>
       <Platform>Windows x64 portable</Platform>
-      <Version>1.1.17</Version>
-      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.17_x64-portable.exe</URL>
-      <Size_Bytes>76138984</Size_Bytes>
-      <SHA256>eb2ab0a26257a0e6fc69783e075c4895a114df2dd98ab8514dba750cffeb7eb1</SHA256>
+      <Version>1.1.21</Version>
+      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.21_x64-portable.exe</URL>
+      <Size_Bytes>70098408</Size_Bytes>
+      <SHA256>769caba84a62ee7d488d78d4fc595827886c9c8f6d7a46ef88d36e0f8cdced2f</SHA256>
     </File>
     <File>
       <Platform>macOS Apple silicon DMG</Platform>
-      <Version>1.1.18</Version>
-      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.18_aarch64.dmg</URL>
-      <Size_Bytes>24981441</Size_Bytes>
-      <SHA256>dc28c75f95fd36e39edcec4f12e1c6c41ae3e271fcf21242594c958bf8d561c1</SHA256>
+      <Version>1.1.21</Version>
+      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.21_aarch64.dmg</URL>
+      <Size_Bytes>25008168</Size_Bytes>
+      <SHA256>da2c4f2d4dc60e9640fa624857577824e85678032e3d54e347f46e44992174a4</SHA256>
     </File>
     <File>
       <Platform>Linux x86_64 deb</Platform>
@@ -165,17 +165,17 @@ Download: https://www.zippdesk.com/download</Char_Desc_2000>
     </File>
     <File>
       <Platform>Android ARM64 APK</Platform>
-      <Version>1.1.18</Version>
-      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.18_arm64.apk</URL>
-      <Size_Bytes>8120917</Size_Bytes>
-      <SHA256>95f7326727c8ceeebc17a325104d734c996251e966be67fb6ece1fc47a861193</SHA256>
+      <Version>1.1.21</Version>
+      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.21_arm64.apk</URL>
+      <Size_Bytes>8133205</Size_Bytes>
+      <SHA256>a9585b3ac0b7f544b4538fd20713bc6991369053f9fc7ee5c1be49cb933ebfd5</SHA256>
     </File>
     <File>
       <Platform>iOS IPA (TestFlight distribution)</Platform>
-      <Version>1.1.18</Version>
-      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.18_ios.ipa</URL>
-      <Size_Bytes>4343507</Size_Bytes>
-      <SHA256>c421fe5198c91c843b7448684c18cbe6f134f02eb46ee12acc3560e416ca04de</SHA256>
+      <Version>1.1.21</Version>
+      <URL>https://downapp.zippdesk.com/releases/Zipp_1.1.21_ios.ipa</URL>
+      <Size_Bytes>4355211</Size_Bytes>
+      <SHA256>bd9b8f8f57297698c472788ca9927242cc273a09bc1e77eddbcf004552582af2</SHA256>
     </File>
   </Publisher_Platform_Files>
   <Publisher_Screenshots>
